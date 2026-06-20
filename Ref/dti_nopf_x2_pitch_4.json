@@ -19,6 +19,7 @@
 	"ProtocolName": "dti_nopf_x2_pitch",
 	"ScanningSequence": "EP",
 	"SequenceVariant": "SK\\SP",
+	"PulseSequenceType": "Gradient Echo EPI",
 	"ScanOptions": "FS",
 	"SequenceName": "*ep_b0",
 	"ImageType": ["ORIGINAL", "PRIMARY", "DIFFUSION", "NONE", "ND", "MOSAIC"],
@@ -37,7 +38,6 @@
 	"RepetitionTime": 5.6,
 	"SpoilingState": true,
 	"FlipAngle": 90,
-	"PartialFourier": 1,
 	"BaseResolution": 72,
 	"ShimSetting": [
 		6812,
@@ -66,6 +66,7 @@
 	"ReconMatrixPE": 72,
 	"BandwidthPerPixelPhaseEncode": 29.869,
 	"ParallelReductionFactorInPlane": 2,
+	"ParallelReductionFactorOutOfPlane": 1,
 	"EffectiveEchoSpacing": 0.000464993,
 	"DerivedVendorReportedEchoSpacing": 0.000929987,
 	"TotalReadoutTime": 0.0330145,
@@ -120,5 +121,5 @@
 	"InPlanePhaseEncodingDirectionDICOM": "COL",
 	"BidsGuess": ["dwi","_acq-epb0p2_dir-AP_run-4_dwi"],
 	"ConversionSoftware": "dcm2niix",
-	"ConversionSoftwareVersion": "v1.0.20260416"
+	"ConversionSoftwareVersion": "v1.0.20260620"
 }
